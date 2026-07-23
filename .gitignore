@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# Remotion & Build outputs
+build/
+**/build/
+dist/
+**/dist/
+.remotion/
+
+# Temporary frame previews, test renders & scratch files
+anti-video/frame_*.png
+anti-video/out*.png
+anti-video/out.mp4
+anti-video/part1.txt
+anti-video/part2.txt
+scratch/
+**/scratch/
+
+# Temporary folders & sub-repos
+temp_git/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

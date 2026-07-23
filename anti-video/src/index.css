@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red-start: #EC1919;
+  --color-brand-red-end: #B81918;
+  --color-brand-silver-start: #FCFCFC;
+  --color-brand-silver-end: #CBCBCB;
+  --color-brand-black: #111111;
+  --color-brand-gray-dark: #333333;
+  --color-brand-gray-medium: #6B6B6B;
+  --color-brand-silver-light: #E8E8E8;
+  
+  --font-title: "UTM Nokia", "Montserrat", sans-serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
+.bg-brand-silver {
+  background: linear-gradient(135deg, var(--color-brand-silver-start) 0%, var(--color-brand-silver-end) 100%);
+}
+
+.bg-brand-red {
+  background: linear-gradient(135deg, var(--color-brand-red-start) 0%, var(--color-brand-red-end) 100%);
+}
+
+.bg-glass {
+  background: rgba(255, 245, 245, 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 2px solid rgba(236, 25, 25, 0.45);
+  box-shadow: 0 10px 28px 0 rgba(236, 25, 25, 0.1), 0 2px 8px 0 rgba(0, 0, 0, 0.04);
+}
+
+.bg-glass-dark {
+  background: rgba(255, 242, 242, 0.96);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 2.5px solid rgba(236, 25, 25, 0.55);
+  box-shadow: 0 16px 48px 0 rgba(236, 25, 25, 0.14), 0 4px 16px 0 rgba(0, 0, 0, 0.06);
+}
+
+.bg-glass-red {
+  background: rgba(255, 238, 238, 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 3px solid rgba(236, 25, 25, 0.65);
+  box-shadow: 0 16px 48px 0 rgba(236, 25, 25, 0.18), 0 4px 16px 0 rgba(0, 0, 0, 0.08);
+}
+
+.bg-glass-cyan {
+  background: rgba(240, 249, 255, 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 2.5px solid rgba(2, 132, 199, 0.5);
+  box-shadow: 0 12px 36px 0 rgba(2, 132, 199, 0.1);
+}
+
+.bg-scene-1 {
+  background: linear-gradient(180deg, #FCFCFC 0%, #EBEBEB 100%);
+}
+
+.bg-scene-2 {
+  background: linear-gradient(180deg, #FCFCFC 0%, #EBEBEB 100%);
+}
+
+.bg-scene-3 {
+  background: linear-gradient(180deg, #FCFCFC 0%, #EBEBEB 100%);
+}
+
+.bg-scene-4 {
+  background: linear-gradient(180deg, #FCFCFC 0%, #EBEBEB 100%);
+}
+
+.bg-scene-5 {
+  background: linear-gradient(180deg, #FCFCFC 0%, #EBEBEB 100%);
+}
+
+.bg-scene-6 {
+  background: linear-gradient(180deg, #FCFCFC 0%, #EBEBEB 100%);
+}
+
+.bg-scene-7 {
+  background: linear-gradient(180deg, #FCFCFC 0%, #EBEBEB 100%);
+}
+
+.bg-scene-8 {
+  background: linear-gradient(180deg, #FCFCFC 0%, #EBEBEB 100%);
+}
+
