@@ -101,45 +101,46 @@ if (!fs.existsSync(assetsDir)) {
 const scenes = [
   {
     id: 1,
-    imagePrompt: 'An ultra-realistic cinematic photo of a tired young Vietnamese male software developer in his late 20s, looking exhausted, resting his head on his arm on a wooden desk next to his open laptop late at night. The laptop screen is open, casting a soft cool white and blue glow onto his face. The background is a dark room with a very subtle, dim deep red ambient light. Masterpiece, highly detailed skin texture, realistic reflection on the screen, raw photo style, professional color grading with grays, blacks, and subtle red accents. No text, no letters, no words, no logos.',
+    imagePrompt: 'An ultra-realistic cinematic photo of a tired young Vietnamese male software developer in his late 20s, looking exhausted, sitting at a wooden desk late at night. He is positioned on the right side of the frame, resting his head on his arm. On the left side of the desk is his open laptop, casting a soft cool glow. The entire left-middle and upper-middle areas of the frame are empty, dark, and simple, with a subtle dim deep red ambient backlight. Masterpiece, highly detailed skin texture, sharp focus throughout, clear details, no background blur, no bokeh. Clean screen, no text, no letters, no words, no logos. Aspect ratio 9:16.',
     voiceText: 'Web Developer bão hòa, lương chững, lo sợ đào thải ở tuổi ba mươi? Thực tế tuyển dụng!'
   },
   {
     id: 2,
-    imagePrompt: 'An ultra-realistic portrait photo of a confident, smiling young Vietnamese male data engineer in his late 20s, sitting at a clean desk in a modern high-tech corporate office. He is looking at his laptop screen. Bright and clean studio lighting with soft shadows. The office has large glass windows and concrete walls in the background. The color palette is dominated by clean silver-grays, whites, and subtle thin glowing deep red accent lines on the desk edge. Sharp focus, shallow depth of field, highly detailed, photorealistic, 8k resolution. No text, no letters, no words, no logos.',
+    imagePrompt: 'An ultra-realistic portrait photo of a confident, smiling young Vietnamese male data engineer in his late 20s, sitting in a modern high-tech office. The subject is positioned on the right third of the frame, looking towards his laptop. The left-middle and upper-middle areas are clean and uncluttered, showing a background of large glass windows and concrete walls. Bright, clean studio lighting with soft shadows. The color palette is dominated by clean silver-grays, whites, with subtle thin glowing deep red accent lines. Sharp focus throughout, clear background details, no blur, no bokeh, highly detailed, photorealistic, 8k resolution. Clean screen, no text, no letters, no words, no logos. Aspect ratio 9:16.',
     voiceText: 'Nhưng bạn có biết, một cánh cửa khác mang tên Data Engineering đang cực kỳ khát nhân sự gốc Backend hơn bao giờ hết?'
   },
   {
     id: 3,
-    imagePrompt: 'An ultra-realistic conceptual photo of a minimalist dark office desk, close-up of a hand clicking a computer mouse, with screen glow and warning-red backlight in the background, symbolizing job rejection and high competition. No text, no letters, no words, no logos.',
+    imagePrompt: 'An ultra-realistic conceptual photo of a minimalist corporate tech desk. Close-up of a hand clicking a computer mouse on the bottom-right corner of the frame. The background is a clean, dark, warning-red and charcoal-gray wall, in sharp focus with clear details, no blur, no bokeh. Soft blue screen glow gently reflects on the desk. The central and upper areas are completely clean, empty negative space. Cinematic soft lighting, professional color grading. Clean screen, no text, no letters, no words, no logos. Aspect ratio 9:16.',
     voiceText: 'Thị trường Web Developer hiện tại đang chứng kiến tỷ lệ chọi đỏ rực. Hàng ngàn CV chen chúc cho một vị trí Fresher.'
   },
   {
     id: 4,
-    imagePrompt: 'An ultra-realistic 3D conceptual visualization of a futuristic big data processing network system. A clean central core database node connected to multiple surrounding smaller node spheres through glowing data pipeline lines. The lines are flowing with small bright particles. The entire system is rendered in metallic silver-gray, clean white, and glowing deep red colors. The background is a clean, minimal gradient of silver-white and gray. Soft corporate studio lighting, premium technology aesthetic, sharp details, glassmorphism elements, 8k resolution. No text, no letters, no words, no logos.',
+    imagePrompt: 'An ultra-realistic cinematic photo of a modern high-tech server room with rows of server racks. The server racks are in sharp focus, showing clean white and silver-gray structures with subtle blinking deep red led indicators. The entire background is sharp and clear with fully visible details, no blur, no bokeh. The center of the frame is clean and uncluttered. No floating nodes, no digital lines, no graphic diagrams, no charts. Premium technology aesthetic, soft studio lighting, clean gradients, 8k resolution. Clean screen, no text, no letters, no words, no logos. Aspect ratio 9:16.',
     voiceText: 'Trong khi đó, các doanh nghiệp lớn, ngân hàng, công ty thương mại điện tử đang ngập trong dữ liệu thô và họ cực kỳ thiếu kỹ sư xử lý Big Data.'
   },
   {
     id: 5,
-    imagePrompt: 'An ultra-realistic 3D visualization of a futuristic technology laboratory workspace, with abstract holographic code structures and logical database blocks floating in a clean, minimal environment. Neon red and bright white ambient glow, clean silver-gray background. Masterpiece, high-tech aesthetic. Clean screen, no text, no letters, no words, no logos.',
+    imagePrompt: 'An ultra-realistic 3D render of a clean, minimalist futuristic technology laboratory background. The environment is extremely minimal, showing soft silver-gray walls and a subtle glowing red accent line in the far distance. No floating code, no database blocks, no graphics. The entire background is in sharp focus with fully visible details, no blur, no bokeh, providing a clean, uncluttered canvas for UI overlay. Masterpiece, premium tech-grey style. Clean screen, no text, no letters, no words, no logos. Aspect ratio 9:16.',
     voiceText: 'Lợi thế lớn nhất của Software Engineer khi chuyển sang DE là gì? Bạn đã đi được năm mươi phần trăm chặng đường rồi.'
   },
   {
     id: 6,
-    imagePrompt: 'An ultra-realistic 3D visualization of abstract cloud database nodes and network cluster architectures floating in a dark virtual tech space. Glowing lines connecting database structures, neon red and bright white accent lighting. Futuristic cyber atmosphere. Clean screen, no text, no letters, no words, no logos.',
+    imagePrompt: 'An ultra-realistic 3D render of a futuristic clean virtual technology room. The environment is highly minimal, with soft silver-white gradients, clean metallic textures, and a subtle glowing red ambient light. No floating network nodes, no digital diagrams, no lines. The entire background is in sharp focus with fully visible details, no blur, no bokeh. Clean screen, no text, no letters, no words, no logos. Aspect ratio 9:16.',
     voiceText: 'Chỉ cần đắp thêm năm mươi phần trăm kiến thức dữ liệu lớn còn lại như Spark, Airflow, và Kafka...'
   },
   {
     id: 7,
-    imagePrompt: 'An ultra-realistic photo of a confident and successful young Vietnamese male engineer in smart casual clothes, walking forward through the office lobby, smiling, looking self-assured. High-end spacious corporate office lobby with floor-to-ceiling glass windows, indoor green plants, and clean gray architecture. Soft natural sunlight filling the room, cinematic daylight. No text, no letters, no words, no logos.',
+    imagePrompt: 'An ultra-realistic photo of a confident and smiling young Vietnamese male engineer in smart casual clothes, walking forward. He is positioned on the right third of the frame, looking self-assured. The left side of the frame shows a clean, spacious, high-end corporate office lobby with glass walls and indoor plants. The entire scene is in sharp focus with clear details, no blur, no bokeh. Soft natural daylight, cinematic lighting, clean gray and silver palette with red accents. Clean screen, no text, no letters, no words, no logos. Aspect ratio 9:16.',
     voiceText: 'Đừng để bản thân kẹt lại trong vùng bão hòa. Hãy nâng cấp sự nghiệp với Data Engineer ngay.'
   },
   {
     id: 8,
-    imagePrompt: 'An ultra-realistic 3D mockup of a modern digital tablet displaying a clean cover page of a tech guidebook, lying flat on a sleek metallic silver desk. The cover design on the tablet screen features an abstract minimalist technology network pattern with clean lines glowing in deep red and silver-white. The environment is a clean, bright studio setup with soft shadows and a minimal silver-gray gradient background. High-end product photography style, clean reflections, photorealistic texture. No text, no letters, no words, no logos.',
+    imagePrompt: 'An ultra-realistic 3D mockup of a modern digital tablet lying flat on a sleek metallic silver desk, positioned in the lower third of the frame. The tablet screen shows a clean abstract tech pattern glowing in deep red and silver-white. The upper and middle areas of the frame are a clean, empty, minimal silver-gray gradient background, in sharp focus with clear details, no blur, no bokeh. High-end product photography style, clean reflections, photorealistic texture. No text, no letters, no words, no logos on the tablet cover. Aspect ratio 9:16.',
     voiceText: 'Bình luận ngay chữ D E dưới video này để nhận lộ trình chi tiết từ Tech Lead Rikkeisoft!'
   }
 ];
+
 
 // Helper to make POST request using native HTTPS
 function postRequest(url, headers, body) {
@@ -227,7 +228,9 @@ function downloadFile(url, destPath) {
   });
 }
 
-// Function to call Gemini API (gemini-2.5-flash-image)
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// Function to call Gemini API (gemini-2.5-flash-image) with retry logic
 async function generateGeminiImage(prompt, id) {
   if (!GEMINI_API_KEY) {
     console.warn(`[Skip] Gemini API Key missing. Skipping Image Scene ${id}.`);
@@ -251,30 +254,60 @@ async function generateGeminiImage(prompt, id) {
     }
   };
 
-  try {
-    console.log(`Generating image for Scene ${id} via Gemini...`);
-    const res = await postRequest(url, headers, body);
-    if (res.candidates && res.candidates[0] && res.candidates[0].content && res.candidates[0].content.parts[0]) {
-      const part = res.candidates[0].content.parts[0];
-      if (part.inlineData && part.inlineData.data) {
-        const base64Bytes = part.inlineData.data;
-        const buffer = Buffer.from(base64Bytes, 'base64');
-        const destPath = path.join(assetsDir, `scene${id}_bg.png`);
-        fs.writeFileSync(destPath, buffer);
-        console.log(`Successfully generated image for Scene ${id}: ${destPath}`);
-        return true;
+  const maxAttempts = 5;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      console.log(`Generating image for Scene ${id} via Gemini (Attempt ${attempt}/${maxAttempts})...`);
+      const res = await postRequest(url, headers, body);
+      
+      if (res && res.error) {
+        if (res.error.code === 429) {
+          const waitTime = 30 * attempt;
+          console.warn(`Rate limit 429 for Scene ${id}. Waiting ${waitTime}s before retry...`);
+          await sleep(waitTime * 1000);
+          continue;
+        } else {
+          console.error(`Gemini Error for Scene ${id}:`, res.error.message || JSON.stringify(res.error));
+          return false;
+        }
+      }
+
+      if (res.candidates && res.candidates[0] && res.candidates[0].content && res.candidates[0].content.parts[0]) {
+        const part = res.candidates[0].content.parts[0];
+        if (part.inlineData && part.inlineData.data) {
+          const base64Bytes = part.inlineData.data;
+          const buffer = Buffer.from(base64Bytes, 'base64');
+          const destPath = path.join(assetsDir, `scene${id}_bg.png`);
+          fs.writeFileSync(destPath, buffer);
+          console.log(`Successfully generated image for Scene ${id}: ${destPath}`);
+          return true;
+        }
+      }
+      
+      console.error(`Failed to generate image for Scene ${id} on attempt ${attempt}:`, JSON.stringify(res));
+      if (attempt < maxAttempts) {
+        console.log(`Retrying in 15s...`);
+        await sleep(15000);
+      }
+    } catch (error) {
+      console.error(`Error on attempt ${attempt} for Scene ${id}:`, error.message);
+      if (attempt < maxAttempts) {
+        console.log(`Retrying in 15s...`);
+        await sleep(15000);
       }
     }
-    console.error(`Failed to generate image for Scene ${id}:`, JSON.stringify(res));
-    return false;
-  } catch (error) {
-    console.error(`Error calling Gemini Image API for Scene ${id}:`, error.message);
-    return false;
   }
+  return false;
 }
 
 // Function to call Vbee TTS API with dynamic voice code and poll until complete
 async function generateVbeeVoice(text, id, voiceCode) {
+  const destPath = path.join(assetsDir, `scene${id}_voice.mp3`);
+  if (fs.existsSync(destPath)) {
+    console.log(`[Skip] Voiceover file already exists for Scene ${id}: ${destPath}`);
+    return true;
+  }
+
   if (!VBEE_API_KEY || !VBEE_APP_ID) {
     console.warn(`[Skip] Vbee credentials missing (API Key/App ID). Skipping Voice Scene ${id}.`);
     return false;
